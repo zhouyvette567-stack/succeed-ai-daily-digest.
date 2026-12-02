@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "prompts.chat",
+      "title_cn": "prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary_cn": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "https://github.com/f/prompts.chat",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "技术动态",
+      "title": "LLMs-from-scratch",
+      "title_cn": "LLMs-from-scratch",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "title_cn": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ...",
+      "summary_cn": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks...",
+      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "title_cn": "WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
+      "summary_cn": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "title_cn": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, ...",
+      "summary_cn": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors,...",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "summary_cn": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "summary_cn": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "新产品",
+      "title": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google's Fast Model",
+      "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "summary_cn": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "AI Regulation Updates - EU AI Act Implementation",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "European Union implements AI Act, setting global standard for AI regulation.",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "AI Chip Market Competition Intensifies",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://example.com/ai-chip-market-2026",
+      "date": "2026-12-02"
+    }
+  ]
+}

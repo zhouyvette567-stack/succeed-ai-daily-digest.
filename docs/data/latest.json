@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "category": "技术动态",
       "title": "prompts.chat",
-      "title_cn": "提示.聊天",
+      "title_cn": "prompts.chat",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
-      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
+      "summary_cn": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
       "url": "https://github.com/f/prompts.chat",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "技术动态",
       "title": "LLMs-from-scratch",
-      "title_cn": "从零开始的LLM",
+      "title_cn": "LLMs-from-scratch",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "summary_cn": "从零开始，在 PyTorch 中逐步实现一个类似 ChatGPT 的 LLM",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "summary_cn": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "AI论文",
-      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-      "title_cn": "SelfGuard：用于多模态越狱检测的自监督偏差建模",
-      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete...",
-      "summary_cn": "多模态大语言模型（MLLM）具备强大的视觉-语言推理能力，但仍易受到越狱攻击，此类攻击利用微妙的跨模态线索来绕过安全机制。检测此类攻击很困难，因为有害数据稀缺且发展迅速，而检测...",
-      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
-      "url": "http://arxiv.org/abs/2611.41910v1",
-      "date": "2026-12-01"
-    },
-    {
-      "category": "AI论文",
-      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-      "title_cn": "RoboPSer：通过引导式模型到策略的优化实现可靠且多样化的机器人笔尖旋转",
-      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...",
-      "summary_cn": "当灵巧操作需要精确的受力时机和接触转换时，即使在执行器、延迟和接触校准之后，通过模拟训练的策略在真实机器人上仍可能完全失效。我们提出了一个三阶段框架，使此类策略从零成功率发展到可靠执行。...",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
-      "url": "http://arxiv.org/abs/2611.41908v1",
-      "date": "2026-12-01"
-    },
-    {
-      "category": "AI论文",
-      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-      "title_cn": "Muon胜出的时机与原因：与SGD的复杂性理论区分",
-      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,...",
-      "summary_cn": "Muon 等矩阵符号优化器在 LLM 预训练中表现出显著的实证优势，但其优于标准随机梯度下降（SGD）的理论解释仍不明确。一个根本性的障碍在于，在经典的欧几里得光滑性和有限方差假设下，...",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "title_cn": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ...",
+      "summary_cn": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks...",
       "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
-      "url": "http://arxiv.org/abs/2611.41906v1",
-      "date": "2026-12-01"
+      "url": "http://arxiv.org/abs/2612.02456v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "title_cn": "WASD: Writing Agents Steer Dreams",
+      "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
+      "summary_cn": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.02446v1",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "AI论文",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "title_cn": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, ...",
+      "summary_cn": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors,...",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.02447v1",
+      "date": "2026-12-02"
     },
     {
       "category": "新产品",
       "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
-      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic's Latest Model",
       "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
-      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "summary_cn": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "新产品",
       "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
-      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "title_cn": "GPT-4o Mini - OpenAI's Cost-Effective Model",
       "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
-      "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
+      "summary_cn": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
       "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "新产品",
       "title": "Gemini 1.5 Flash - Google's Fast Model",
-      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
+      "title_cn": "Gemini 1.5 Flash - Google's Fast Model",
       "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
-      "summary_cn": "Google发布Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
-      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "summary_cn": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://deepmind.google/technologies/gemini/flash/",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "行业热点",
       "title": "AI Regulation Updates - EU AI Act Implementation",
-      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "title_cn": "AI Regulation Updates - EU AI Act Implementation",
       "summary": "European Union implements AI Act, setting global standard for AI regulation.",
-      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "summary_cn": "European Union implements AI Act, setting global standard for AI regulation.",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
       "category": "行业热点",
       "title": "AI Chip Market Competition Intensifies",
-      "title_cn": "人工智能芯片市场竞争加剧",
+      "title_cn": "AI Chip Market Competition Intensifies",
       "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
-      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
-      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
+      "summary_cn": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://example.com/ai-chip-market-2026",
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     }
   ]
 }
