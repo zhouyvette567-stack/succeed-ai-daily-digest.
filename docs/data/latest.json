@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
       "category": "技术动态",
       "title": "prompts.chat",
       "title_cn": "提示.聊天",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
-      "comment": "开源阵营再下一城，但光看参数没用，能不能跑起来、好不好用才是关键。",
+      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，并享有完全的隐私。",
+      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
       "url": "https://github.com/f/prompts.chat",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "技术动态",
       "title": "LLMs-from-scratch",
       "title_cn": "从零开始的LLM",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "summary_cn": "从零开始，在 PyTorch 中逐步实现一个类似 ChatGPT 的 LLM",
-      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
+      "summary_cn": "在 PyTorch 中从头开始逐步实现一个类似 ChatGPT 的 LLM",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "AI论文",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "title_cn": "用于计算机使用代理的基于事实的策略学习",
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...",
-      "summary_cn": "多模态大语言模型催生了计算机使用代理（CUA），它们能够感知屏幕截图，并在较长的时间范围内操作真实的桌面应用程序。然而，这些agent经常采取对于当前任务来说看似合理，但与给定屏幕内容并不相符的操作。我们认为...",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "http://arxiv.org/abs/2612.04357v1",
-      "date": "2026-12-04"
+      "title": "Agentic Geometric Perception",
+      "title_cn": "主动几何感知",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
+      "summary_cn": "AI 代理开辟了一种全新的问题解决范式，在这种范式中，它们动态地组合工具、检查中间结果并调整策略，而不是遵循固定的程序。我们探索了这种能力在几何感知、从视觉观察中恢复 3D 结构和运动方面的应用。...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.06322v1",
+      "date": "2026-12-05"
     },
     {
       "category": "AI论文",
-      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-      "title_cn": "FLIP：用于大型前馈网络的快速准确的全局 Lipschitz 估计",
-      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast a...",
-      "summary_cn": "神经网络的 Lipschitz 常数广泛应用于鲁棒性、控制、泛化界限和训练稳定性。随着现代神经网络的规模不断扩大，现有的 Lipschitz 常数估算方法要么非常耗时，要么过于宽松。在本文中，我们重点关注快速的a...",
-      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
-      "url": "http://arxiv.org/abs/2612.04353v1",
-      "date": "2026-12-04"
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "title_cn": "LiteCa：用于扩散加速的内存高效特征缓存",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
+      "summary_cn": "特征缓存通过在不同时间步长之间重用中间特征来加速扩散变压器（DiT）。最近，基于预测的方法表明，模块特征在不同时间步之间以可预测的方式演变，从而能够进行时间外推以实现特征预测。然而，存储模块级...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.06318v1",
+      "date": "2026-12-05"
     },
     {
       "category": "AI论文",
-      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-      "title_cn": "双条件架构：一种用于优化多时域需求预测的混合神经方法",
-      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forec...",
-      "summary_cn": "即使已经有预测，多时域需求预测仍存在与时间准确性和累计需求量估算相关的挑战。本研究提出了双条件架构 (DCA)，这是一种混合型模块化神经网络架构，旨在优化现有预测。...",
-      "comment": "学术界的新尝试，能否转化为实用产品？时间会给出答案。",
-      "url": "http://arxiv.org/abs/2612.04348v1",
-      "date": "2026-12-04"
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "title_cn": "在不到 50 个 GPU 小时内从零开始训练富有表现力的视频扩散世界模型",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin...",
+      "summary_cn": "自回归视频扩散已成为一种很有前景的方法，可用于训练能够模拟动态环境中复杂互动的富有表现力的世界模型。然而，现有视频扩散模型的训练成本通常非常高昂，这往往会限制开源研究的……...",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.06312v1",
+      "date": "2026-12-05"
     },
     {
       "category": "新产品",
@@ -59,7 +59,7 @@
       "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
       "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "新产品",
@@ -67,9 +67,9 @@
       "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
       "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
       "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
-      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧，按量付费伤不起。",
       "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "新产品",
@@ -79,7 +79,7 @@
       "summary_cn": "Google 发布 Gemini 1.5 Flash，以实现更快的推理速度和更低的成本。",
       "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://deepmind.google/technologies/gemini/flash/",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "行业热点",
@@ -87,9 +87,9 @@
       "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
       "summary": "European Union implements AI Act, setting global standard for AI regulation.",
       "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
-      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     {
       "category": "行业热点",
@@ -99,7 +99,7 @@
       "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
       "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
       "url": "https://example.com/ai-chip-market-2026",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     }
   ]
 }
