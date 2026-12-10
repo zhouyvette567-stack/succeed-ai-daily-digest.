@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "prompts.chat",
+      "title_cn": "提示.聊天",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary_cn": "原名“Awesome ChatGPT Prompts”。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
+      "url": "https://github.com/f/prompts.chat",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "技术动态",
+      "title": "LLMs-from-scratch",
+      "title_cn": "从零开始的LLM",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "在 PyTorch 中从头开始逐步实现一个类似 ChatGPT 的 LLM",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "title_cn": "让我们一步步地失败：通过可靠的较差教师实现更好的对比蒸馏",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
+      "summary_cn": "对比蒸馏（Contrastive Distillation）使用由两个教师策略之间的对数概率差定义的奖励来训练学生策略，最近作为策略内蒸馏（On-Policy Distillation）的替代方法而备受关注。然而，以往的方法通常是将一个针对特定任务、经过强化学习训练的教师模型与一个b进行对比。...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "On the science of autonomous research and discovery I",
+      "title_cn": "关于自主研究与发现的科学I",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
+      "summary_cn": "我们提出了一种旨在评估多智能体自主研究系统（MARS）的框架，其中一个智能体或由多个智能体组成的系统通过爬山法完成代码优化任务。我们将MARS的性能分解为可衡量的指标：(i) 持续学习，(ii) 想法多样性，以及 (iii) 多智能体...",
+      "comment": "研究成果发布，理论很美好，落地才知道真假，保持审慎乐观。",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "AI论文",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "title_cn": "AHa-3D：用于Agentic Real2Sim的基于3D的反馈和优化循环",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
+      "summary_cn": "GPT-6 Astra 等前沿编码代理现在可以将整个房间编写为 Blender 程序，这使它们成为从照片或视频进行实景到模拟（Real2Sim）重建的有前景途径。这些代理在一个反馈-优化循环中工作：它们渲染场景，将其与输入进行比较并进行编辑。...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
+      "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "summary_cn": "OpenAI 推出了 GPT-4o Mini，以更低的成本提供高性能。",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "新产品",
+      "title": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
+      "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "summary_cn": "Google 发布 Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD 和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://example.com/ai-chip-market-2026",
+      "date": "2026-12-10"
+    }
+  ]
+}
