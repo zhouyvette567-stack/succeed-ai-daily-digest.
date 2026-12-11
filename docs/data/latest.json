@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
       "category": "技术动态",
       "title": "prompts.chat",
       "title_cn": "提示.聊天",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary_cn": "原名“Awesome ChatGPT Prompts”。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "summary_cn": "F.K.A.很棒的 ChatGPT 提示。分享、发现并收集社区中的提示。免费和开源——为您的组织自行托管，并具有完全的隐私。",
       "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
       "url": "https://github.com/f/prompts.chat",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "技术动态",
       "title": "LLMs-from-scratch",
-      "title_cn": "从零开始的LLM",
+      "title_cn": "LLMs-from-scratch",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "summary_cn": "在 PyTorch 中从头开始逐步实现一个类似 ChatGPT 的 LLM",
-      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "summary_cn": "在 PyTorch 中从头开始一步步实现类似 ChatGPT 的 LLM",
+      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "AI论文",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "title_cn": "让我们一步步地失败：通过可靠的较差教师实现更好的对比蒸馏",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b...",
-      "summary_cn": "对比蒸馏（Contrastive Distillation）使用由两个教师策略之间的对数概率差定义的奖励来训练学生策略，最近作为策略内蒸馏（On-Policy Distillation）的替代方法而备受关注。然而，以往的方法通常是将一个针对特定任务、经过强化学习训练的教师模型与一个b进行对比。...",
-      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
-      "url": "http://arxiv.org/abs/2612.15491v1",
-      "date": "2026-12-10"
-    },
-    {
-      "category": "AI论文",
-      "title": "On the science of autonomous research and discovery I",
-      "title_cn": "关于自主研究与发现的科学I",
-      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent...",
-      "summary_cn": "我们提出了一种旨在评估多智能体自主研究系统（MARS）的框架，其中一个智能体或由多个智能体组成的系统通过爬山法完成代码优化任务。我们将MARS的性能分解为可衡量的指标：(i) 持续学习，(ii) 想法多样性，以及 (iii) 多智能体...",
-      "comment": "研究成果发布，理论很美好，落地才知道真假，保持审慎乐观。",
-      "url": "http://arxiv.org/abs/2612.15488v1",
-      "date": "2026-12-10"
-    },
-    {
-      "category": "AI论文",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "title_cn": "AHa-3D：用于Agentic Real2Sim的基于3D的反馈和优化循环",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
-      "summary_cn": "GPT-6 Astra 等前沿编码代理现在可以将整个房间编写为 Blender 程序，这使它们成为从照片或视频进行实景到模拟（Real2Sim）重建的有前景途径。这些代理在一个反馈-优化循环中工作：它们渲染场景，将其与输入进行比较并进行编辑。...",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "title_cn": "MI-MMSearch：多模式代理搜索的多图像视觉中心基准",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "summary_cn": "多模态大语言模型 (MLLM) 现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统仍然表现出浅层多模态推理。 Current benchmarks typically rely on a single image, after which retrieval and re...",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "http://arxiv.org/abs/2612.15487v1",
-      "date": "2026-12-10"
+      "url": "http://arxiv.org/abs/2612.17347v1",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "AI论文",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "title_cn": "使用点轨迹进行代理视频运动编辑",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...",
+      "summary_cn": "许多视频编辑改变的是发生的事情，而不是事情的外观：传球应该到达另一名球员，或者球应该撞倒所有十个球瓶。此类动作编辑必须改变动作及其引起的事件，同时保持视频的其余部分完好无损。然而现有的基于指令的编辑器和 v...",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "http://arxiv.org/abs/2612.17336v1",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "AI论文",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "title_cn": "迷你前沿实验室：智能体能否自动化人工智能研究并从头开始训练语言模型？",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...",
+      "summary_cn": "人工智能系统越来越有能力构建其后继者，将递归自我改进（RSI）从一种想法转变为一种可测量的能力。然而，大多数现有的 RSI 基准仅涵盖有限的设置，重点关注小型模型和有限的 GPU 访问。我们推出Mini-F...",
+      "comment": "开源阵营再下一城，但光看参数没用，能不能跑起来、好不好用才是关键。",
+      "url": "http://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-11"
     },
     {
       "category": "新产品",
       "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
       "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
       "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
-      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，改进了推理和编码功能。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "新产品",
       "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
-      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "title_cn": "GPT-4o Mini - OpenAI 的经济高效模型",
       "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
-      "summary_cn": "OpenAI 推出了 GPT-4o Mini，以更低的成本提供高性能。",
+      "summary_cn": "OpenAI 推出 GPT-4o Mini，以更低的成本提供高性能。",
       "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "新产品",
       "title": "Gemini 1.5 Flash - Google's Fast Model",
       "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
       "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
-      "summary_cn": "Google 发布 Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
-      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "summary_cn": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://deepmind.google/technologies/gemini/flash/",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "行业热点",
       "title": "AI Regulation Updates - EU AI Act Implementation",
-      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "title_cn": "人工智能法规更新——欧盟人工智能法案实施",
       "summary": "European Union implements AI Act, setting global standard for AI regulation.",
-      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
-      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
+      "summary_cn": "欧盟实施人工智能法案，为人工智能监管制定全球标准。",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "category": "行业热点",
       "title": "AI Chip Market Competition Intensifies",
-      "title_cn": "人工智能芯片市场竞争加剧",
+      "title_cn": "AI芯片市场竞争加剧",
       "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
-      "summary_cn": "英伟达、AMD 和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "summary_cn": "NVIDIA、AMD、Intel在AI芯片市场竞争激烈，新品不断发布。",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://example.com/ai-chip-market-2026",
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     }
   ]
 }
