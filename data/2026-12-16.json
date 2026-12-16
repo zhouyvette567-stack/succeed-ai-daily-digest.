@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "prompts.chat",
+      "title_cn": "提示.聊天",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "https://github.com/f/prompts.chat",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "技术动态",
+      "title": "LLMs-from-scratch",
+      "title_cn": "从零开始的LLM",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "从零开始，在 PyTorch 中逐步实现一个类似 ChatGPT 的 LLM",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "title_cn": "ReSight：用于视频对象分割的代理跟踪",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
+      "summary_cn": "指称视频对象分割旨在对整个视频中由句子描述的对象进行分割和跟踪。跟踪器必须在目标运动、消失以及与类似物体发生相互作用的过程中保持目标的身份，因为错误的关联可能会持续多个帧。我们...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "title_cn": "PokeBot：通过手机和戳动即可获得物理就绪的数字孪生",
+      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon...",
+      "summary_cn": "用于“真实到模拟”的视觉重建工具可以恢复物体的形状，但仅凭外观并不能唯一地确定摩擦力或质量分布等相互作用的物理属性。我们推出了 PokeBot，这是一个廉价且易于使用的框架，它将人类驱动的戳击与力读数和单光子雷达相结合，...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.25144v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "AI论文",
+      "title": "The Case for Machine Cognition",
+      "title_cn": "机器认知的论证",
+      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
+      "summary_cn": "如今，经过学习的人工系统展现出一些值得用认知术语来描述的能力（类比、规划、明显的心理理论），同时也会出现人类或动物绝不会出现的失误。对这些系统的研究涵盖机器学习、心理学、神经科学、语言学和哲学，每个领域都有...",
+      "comment": "研究成果发布，理论很美好，落地才知道真假，保持审慎乐观。",
+      "url": "http://arxiv.org/abs/2612.25135v1",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
+      "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "summary_cn": "Anthropic发布了Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧，按量付费伤不起。",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "新产品",
+      "title": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
+      "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "summary_cn": "Google发布Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://example.com/ai-chip-market-2026",
+      "date": "2026-12-16"
+    }
+  ]
+}
