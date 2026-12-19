@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
       "category": "技术动态",
       "title": "prompts.chat",
-      "title_cn": "提示.聊天",
+      "title_cn": "prompts.chat",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
-      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
       "url": "https://github.com/f/prompts.chat",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "技术动态",
       "title": "LLMs-from-scratch",
-      "title_cn": "从零开始的 LLM",
+      "title_cn": "从零开始的LLM",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "summary_cn": "在 PyTorch 中从零开始逐步实现一个类似 ChatGPT 的 LLM",
-      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "AI论文",
-      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
-      "title_cn": "深度测试时训练记忆的稳定性：发散与静默坍塌",
-      "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed c...",
-      "summary_cn": "测试时训练记忆由Titans和ATLAS популяризовал，它将过去存储在一个小型神经网络的权重中。当模型读取输入序列时，该网络会持续学习：每个新标记都会触发网络预测误差上的梯度步长。因此，记忆以固定的c更新。...",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
-      "url": "http://arxiv.org/abs/2612.29065v1",
-      "date": "2026-12-18"
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "title_cn": "通过缺陷自适应重锚在边缘加速视频世界模型",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
+      "summary_cn": "视频世界模型在其采样轨迹上需要进行大量成本高昂的神经评估。缓存会跳过其中一些评估，但每个近似输出都会改变后续的轨迹，并且正是在跳过评估时，其误差是无法观察到的。我们引入了缺陷自适应重新锚定（Defect-Adaptive Reanchoring）方法。...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "date": "2026-12-19"
     },
     {
       "category": "AI论文",
-      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
-      "title_cn": "CryptoBench-SC：用于对称密码分析中代理可验证评估的基准",
-      "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptan...",
-      "summary_cn": "Agent 为对称密码分析的自动化提供了一条新途径，但要评估它们的能力，就需要验证最终答案，并检查分析结论是否得到可靠证据的支持。现有基准缺乏对对称密码分析中研究级任务的系统性覆盖。...",
-      "comment": "研究成果发布，理论很美好，落地才知道真假，保持审慎乐观。",
-      "url": "http://arxiv.org/abs/2612.29063v1",
-      "date": "2026-12-18"
+      "title": "Joint Discrete Diffusion",
+      "title_cn": "联合离散扩散",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a...",
+      "summary_cn": "离散扩散语言模型可以并行生成多个token，但通常在一个步骤内独立采样每个token。在步数较少的情况下，质量会急剧下降，因此需要使用易于处理的联合标记分布模型。我们引入了联合离散扩散（JoDD），它...",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "date": "2026-12-19"
     },
     {
       "category": "AI论文",
-      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-      "title_cn": "在人工智能自动实验室的闭环实验中检测微孔板批次效应",
-      "summary": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the fi...",
-      "summary_cn": "许多生命科学领域的自驱动实验室（SDL）在多孔板中进行实验，存在板间差异（称为批次效应）的风险。这些效应会影响基于人工智能的算法自动选择新实验的效果。然而，...",
-      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
-      "url": "http://arxiv.org/abs/2612.29045v1",
-      "date": "2026-12-18"
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "title_cn": "FrontierCutBench：用于专业视频编辑和创作的 AI 代理基准测试",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front...",
+      "summary_cn": "在现实世界的视频制作中，需要一个代理来完成整个流程：理解原始的多模态素材、规划剪辑、调用代码或编辑工具，以及渲染出成品视频。然而，现有的基准将视觉子任务、短片扩散编辑或纯文本代理隔离开来。我们推出了 Front...",
+      "comment": "跑分赢了，实际用起来如何？用户体感比数字更重要。",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "date": "2026-12-19"
     },
     {
       "category": "新产品",
@@ -57,9 +57,9 @@
       "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
       "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
       "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
-      "comment": "AI模型迭代快得飞起，但有几个真正解决了实际问题？等落地案例。",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "新产品",
@@ -67,19 +67,19 @@
       "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
       "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
       "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
-      "comment": "商业模型再升级，功能看着牛，钱包要捂紧，按量付费伤不起。",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "新产品",
       "title": "Gemini 1.5 Flash - Google's Fast Model",
       "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
       "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
-      "summary_cn": "Google 发布 Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
+      "summary_cn": "Google发布Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
       "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
       "url": "https://deepmind.google/technologies/gemini/flash/",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "行业热点",
@@ -87,9 +87,9 @@
       "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
       "summary": "European Union implements AI Act, setting global standard for AI regulation.",
       "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
-      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     },
     {
       "category": "行业热点",
@@ -99,7 +99,7 @@
       "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
       "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://example.com/ai-chip-market-2026",
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     }
   ]
 }
