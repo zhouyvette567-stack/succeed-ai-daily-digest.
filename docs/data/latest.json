@@ -1,75 +1,105 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
       "category": "技术动态",
       "title": "prompts.chat",
       "title_cn": "prompts.chat",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary_cn": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "comment": "开源阵营再下一城，但光看参数没用，能不能跑起来、好不好用才是关键。",
+      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
       "url": "https://github.com/f/prompts.chat",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "category": "技术动态",
       "title": "LLMs-from-scratch",
-      "title_cn": "LLMs-from-scratch",
+      "title_cn": "从零开始的LLM",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "summary_cn": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "从零开始，在 PyTorch 中逐步实现一个类似 ChatGPT 的 LLM",
       "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
+    },
+    {
+      "category": "AI论文",
+      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+      "title_cn": "通过波斯典故评估大语言模型的文化知识和推理能力",
+      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1) classical poetry annotations ...",
+      "summary_cn": "典故识别是一项需要根据语境激活文化知识的任务，是检验大语言模型（LLM）在开放式、具象化语境中运用所储存信息能力的关键测试。我们引入了一个通过以下方式评估波斯文学典故的框架：（1）古典诗歌注释...",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "http://arxiv.org/abs/2612.30536v1",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "AI论文",
+      "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+      "title_cn": "FlyAudit：利用“诱饵感知”数据飞轮对电子商务图片进行联合审核",
+      "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. The audit must assess multiple visual dimensions quickly and cheaply, yet both natural designs fall s...",
+      "summary_cn": "产品图片往往构成购物者的第一印象，而有缺陷的图片会让购物者望而却步，因此电子商务平台在展示每张图片之前，都会对照细致的视觉规则进行检查。审核必须快速且低成本地评估多个视觉维度，但两种自然设计都无法满足这一要求。...",
+      "comment": "新趋势值得注意，但别盲目跟风，适合自己的才是最好的。",
+      "url": "http://arxiv.org/abs/2612.30512v1",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "AI论文",
+      "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+      "title_cn": "NewsLabs 排行榜：评估语言模型在新闻工作者工作中的表现",
+      "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer assistants show that a problem...",
+      "summary_cn": "如果新闻编辑部将语言模型置于写作工具的背后，就需要知道该模型生成的新闻稿件在不经修改的情况下可以多大频率发布、编辑需要等待多长时间以及成本是多少。一般基准无法回答这些问题，而对消费者助手的审计表明，...",
+      "comment": "商业模型再升级，功能看着牛，钱包要捂紧，按量付费伤不起。",
+      "url": "http://arxiv.org/abs/2612.30496v1",
+      "date": "2026-12-21"
     },
     {
       "category": "新产品",
       "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
-      "title_cn": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
       "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
-      "summary_cn": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
-      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
       "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "category": "新产品",
       "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
-      "title_cn": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
       "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
-      "summary_cn": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
-      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
+      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
       "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "category": "新产品",
       "title": "Gemini 1.5 Flash - Google's Fast Model",
-      "title_cn": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
       "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
-      "summary_cn": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
-      "comment": "又是一个'史上最强'，基准测试刷得飞起，实际应用场景待检验。",
+      "summary_cn": "Google 发布 Gemini 1.5 Flash，以实现更快的推理和更低的成本。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
       "url": "https://deepmind.google/technologies/gemini/flash/",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "category": "行业热点",
       "title": "AI Regulation Updates - EU AI Act Implementation",
-      "title_cn": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
       "summary": "European Union implements AI Act, setting global standard for AI regulation.",
-      "summary_cn": "European Union implements AI Act, setting global standard for AI regulation.",
-      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "category": "行业热点",
       "title": "AI Chip Market Competition Intensifies",
-      "title_cn": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
       "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
-      "summary_cn": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
       "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
       "url": "https://example.com/ai-chip-market-2026",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     }
   ]
 }
