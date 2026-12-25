@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "prompts.chat",
+      "title_cn": "提示.聊天",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary_cn": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "https://github.com/f/prompts.chat",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "技术动态",
+      "title": "LLMs-from-scratch",
+      "title_cn": "从零开始的LLM",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "在 PyTorch 中从零开始逐步实现一个类似 ChatGPT 的 LLM",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "title_cn": "有限群没有非平凡的周期自同构塔",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ fo...",
+      "summary_cn": "我们证明，在同构意义下，有限群$G$的自同构塔$\\mathrm{Aut}^n(G)$不可能为周期性，除非它是常数。这是否定性地回答了Simon Thomas的一个问题。换句话说，如果$n$次迭代自同构群$\\mathrm{Aut}^n(G)$与$G$同构，则...",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "http://arxiv.org/abs/2612.41408v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "title_cn": "最后位置的记忆：具有有界净损失的编码代理的存储记录",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r...",
+      "summary_cn": "大型语言模型（LLM）编码代理将早期问题的记录检索为记忆。不合适的记录可能导致代理无法完成其本可以独自解决的任务。对于具有记忆的代理，已知的保证在期望值上或以高概率成立，而不是在每次运行时都成立。在本研究中，最后位置的记忆 r...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.41406v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "AI论文",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "title_cn": "跨运营商组合攻击：可插拔 LLM 代理框架中的一种新型攻击面",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a ne...",
+      "summary_cn": "可插拔的LLM代理框架通过来自不同载体的第三方组件（即技能、记忆和MCP工具）扩展其功能。此前的工作已提出了针对此类组件的防御措施，但大多数仅适用于单个载体。在本文中，我们揭示了跨运营商组合攻击，这是一种新的...",
+      "comment": "研究成果发布，理论很美好，落地才知道真假，保持审慎乐观。",
+      "url": "http://arxiv.org/abs/2612.41397v1",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
+      "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "summary_cn": "OpenAI推出GPT-4o Mini，以更低的成本提供高性能。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "新产品",
+      "title": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
+      "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "summary_cn": "Google 发布 Gemini 1.5 Flash，实现更快的推理速度和更低的成本。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://example.com/ai-chip-market-2026",
+      "date": "2026-12-25"
+    }
+  ]
+}
