@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "category": "技术动态",
+      "title": "prompts.chat",
+      "title_cn": "提示.聊天",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "summary_cn": "原名“Awesome ChatGPT Prompts”。分享、发现和收集来自社区的提示词。免费且开源——为您的组织自托管，并享有完全的隐私。",
+      "comment": "开源大模型又添新成员，prompts.chat这次能否撼动闭源模型的地位？",
+      "url": "https://github.com/f/prompts.chat",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "技术动态",
+      "title": "LLMs-from-scratch",
+      "title_cn": "从零开始的LLM",
+      "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "summary_cn": "在 PyTorch 中从零开始逐步实现一个类似 ChatGPT 的 LLM",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+      "title_cn": "基于大语言模型的协同进化模型融合，用于神经车辆路径求解器",
+      "summary": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging offers a retraining-free alternative to syn...",
+      "summary_cn": "针对多任务车辆路径问题（VRP）的神经组合优化（NCO）通常难以在特化和泛化之间取得平衡，因为多任务学习可能会因负迁移而牺牲特化能力。虽然模型合并提供了一种无需再训练的替代方案，用于合成...",
+      "comment": "Meta/Llama系又放大招，社区狂欢，不过实际部署成本您考虑过吗？",
+      "url": "http://arxiv.org/abs/2612.43551v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+      "title_cn": "量子重尾多臂老虎机：改进的维度依赖性和下界",
+      "summary": "We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backwards to estimate the expected reward. Assume...",
+      "summary_cn": "我们研究了在量子访问下具有重尾奖励的随机多臂和线性赌博机。学习者一次选择一个动作，并访问代表该动作奖励分布的量子过程，它可以正向和反向运行该过程，以估计预期奖励。假设...",
+      "comment": "研究值得关注，但离实际应用还有距离，别过度解读。",
+      "url": "http://arxiv.org/abs/2612.43546v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "AI论文",
+      "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+      "title_cn": "可行性先于最优性：面向端到端 LLM 组合优化的可行性导向策略优化",
+      "summary": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to directly generate CO solutions. GRPO derives ...",
+      "summary_cn": "在组合优化（CO）中，约束条件决定了解决方案是否有效，而目标函数则用于评估有效解决方案的优劣。最近的研究将组相对策略优化（GRPO）应用于大型语言模型（LLM）的微调，以直接生成CO解。GRPO源自...",
+      "comment": "新模型来了，是骡子是马拉出来遛遛，别光看宣传看实测。",
+      "url": "http://arxiv.org/abs/2612.43545v1",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "新产品",
+      "title": "Claude 3.5 Sonnet - Anthropic's Latest Model",
+      "title_cn": "Claude 3.5 Sonnet - Anthropic 的最新模型",
+      "summary": "Anthropic releases Claude 3.5 Sonnet with improved reasoning and coding capabilities.",
+      "summary_cn": "Anthropic 发布了 Claude 3.5 Sonnet，其推理和编码能力得到提升。",
+      "comment": "模型发布热闹非凡，能不能用、好不好用，用户说了算。",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "新产品",
+      "title": "GPT-4o Mini - OpenAI's Cost-Effective Model",
+      "title_cn": "GPT-4o Mini - OpenAI 的高性价比模型",
+      "summary": "OpenAI launches GPT-4o Mini, offering high performance at lower cost.",
+      "summary_cn": "OpenAI 推出了 GPT-4o Mini，以更低的成本提供高性能。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "新产品",
+      "title": "Gemini 1.5 Flash - Google's Fast Model",
+      "title_cn": "Gemini 1.5 Flash - Google 的快速模型",
+      "summary": "Google releases Gemini 1.5 Flash for faster inference and lower cost.",
+      "summary_cn": "Google 发布 Gemini 1.5 Flash，实现更快的推理速度和更低的成本。",
+      "comment": "新模型发布，效果先观望，价格先准备好——按token计费的玩法，用得起吗？",
+      "url": "https://deepmind.google/technologies/gemini/flash/",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Regulation Updates - EU AI Act Implementation",
+      "title_cn": "人工智能监管最新动态 - 《欧盟人工智能法案》实施",
+      "summary": "European Union implements AI Act, setting global standard for AI regulation.",
+      "summary_cn": "欧盟实施《人工智能法案》，为人工智能监管设定全球标准。",
+      "comment": "AI领域新动态，保持关注，别被营销号带节奏。",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "date": "2026-12-29"
+    },
+    {
+      "category": "行业热点",
+      "title": "AI Chip Market Competition Intensifies",
+      "title_cn": "人工智能芯片市场竞争加剧",
+      "summary": "NVIDIA, AMD, and Intel compete fiercely in AI chip market with new product launches.",
+      "summary_cn": "英伟达、AMD和英特尔通过推出新产品，在人工智能芯片市场展开激烈竞争。",
+      "comment": "行业变化快，今天的热点明天可能就凉了，理性看待。",
+      "url": "https://example.com/ai-chip-market-2026",
+      "date": "2026-12-29"
+    }
+  ]
+}
